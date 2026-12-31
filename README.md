@@ -17,9 +17,10 @@ The app does not ask for Android's internet permission, so it cannot go online.
 
 You need an Android phone or tablet running Android 8 or newer. It has been tested on Android 16.
 
-There is no ready-made download yet, so for now see [Build it yourself](#build-it-yourself).
-
-The first time you open it, tap **Allow access** and turn on file access for DaveFiles.
+1. On the phone, download the APK from the [latest release](https://github.com/daveskura/DaveFiles/releases/latest).
+2. Open it, and allow installs from your browser if Android asks. It may warn that the
+   developer is unknown, which is normal for apps from outside the Play Store.
+3. Open DaveFiles, tap **Allow access** and turn on file access for it.
 
 ## How to use it
 
