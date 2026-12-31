@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Covers internal storage, SD cards and USB drives. Access is only granted per file, when opening or sharing. -->
+<paths>
+    <root-path
+        name="storage"
+        path="storage/" />
+</paths>
